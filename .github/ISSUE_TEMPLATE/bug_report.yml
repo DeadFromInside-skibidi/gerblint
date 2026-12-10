@@ -1,0 +1,19 @@
+name: Bug Report
+description: Report a Gerber, Excellon, BOM/CPL, or SVG rendering issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: env
+    attributes:
+      label: EDA Tool & Python version
+      placeholder: "KiCad 8, Python 3.12, gerblint 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Command & Gerber/Drill Snippet
+      render: text
+    validations:
+      required: true
